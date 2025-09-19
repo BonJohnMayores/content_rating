@@ -1,11 +1,12 @@
-import ContentRating from "./Components/ContentRating"
+import React from "react";
+import ContentRating from "./Components/ContentRating";
 
 function App() {
   return (
-   <>
-  <ContentRating/>
-   </>
-  )
+    <div>
+      <ContentRating />
+    </div>
+  );
 }
 
-export default App
+export default App;
